@@ -19,6 +19,10 @@ export class TipoClaseService {
     });
   }
 
+  findAll() {
+    return this.tipoClaseRepository.findAll();
+  }
+
   async findOne(id: number) {
     const tipoClase = await this.tipoClaseRepository.findByPk(id);
     if (!tipoClase) {
